@@ -1,0 +1,26 @@
+{
+  "first_last": {
+    "Combined_Train": {
+      "ISTD": {
+        "ber": 3.2566095336719796,
+        "epoch": 13
+      },
+      "SBU": {
+        "ber": 5.5093965373442835,
+        "epoch": 17
+      }
+    }
+  },
+  "all_stages": {
+    "Combined_Train": {
+      "ISTD": {
+        "ber": 2.8292369511392383,
+        "epoch": 53
+      },
+      "SBU": {
+        "ber": 5.884769502852031,
+        "epoch": 36
+      }
+    }
+  }
+}
